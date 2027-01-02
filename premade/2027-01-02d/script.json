@@ -1,0 +1,27 @@
+{
+ "id": "d_2027_01_02d",
+ "voice": "mira",
+ "premade": true,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Grand Theft Auto 6 made $3.79 billion on its first day."
+  },
+  {
+   "id": "last",
+   "text": "The last one needed three days to make $1 billion, and that was already a record."
+  },
+  {
+   "id": "pre",
+   "text": "This time, 32.5 million copies were sold before the game even came out."
+  },
+  {
+   "id": "source",
+   "text": "Those are the publisher's own numbers."
+  },
+  {
+   "id": "q",
+   "text": "So, what does Grand Theft Auto 7 have to do to beat that?"
+  }
+ ]
+}
